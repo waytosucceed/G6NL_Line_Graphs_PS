@@ -1,0 +1,194 @@
+{
+  "heading": "Line Graphs And Line Graphs",
+  "topics": [
+    {
+      "heading": "Line Graphs And Line Graphs",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["The temperature (°C) recorded at noon over 5 days in a city is shown in the line graph below.<br>What was the temperature on Wednesday?"],
+    "options": [
+      { "text": "24°C" },
+      { "text": "26°C" },
+      { "text": "28°C" },
+      { "text": "30°C" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/14.png"
+  },
+  {
+    "questionNo": 2,
+    "question": ["On which day was the temperature lowest?"],
+    "options": [
+      { "text": "Monday" },
+      { "text": "Tuesday" },
+      { "text": "Thursday" },
+      { "text": "Friday" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/14.png"
+  },
+  {
+    "questionNo": 3,
+    "question": ["What was the total increase in temperature from Monday to Friday?"],
+    "options": [
+      { "text": "4°C" },
+      { "text": "5°C" },
+      { "text": "6°C" },
+      { "text": "7°C" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/14.png"
+  },
+  {
+    "questionNo": 4,
+    "question": ["What was the combined temperature of Tuesday and Thursday?"],
+    "options": [
+      { "text": "51°C" },
+      { "text": "50°C" },
+      { "text": "52°C" },
+      { "text": "55°C" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/14.png"
+  },
+  {
+    "questionNo": 5,
+    "question": ["How many degrees more was the temperature on Friday compared to Thursday?"],
+    "options": [
+      { "text": "3°C" },
+      { "text": "4°C" },
+      { "text": "5°C" },
+      { "text": "6°C" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/14.png"
+  },
+  {
+    "questionNo": 6,
+    "question": ["On which day was the temperature highest?"],
+    "options": [
+      { "text": "Monday" },
+      { "text": "Tuesday" },
+      { "text": "Thursday" },
+      { "text": "Friday" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/14.png"
+  },
+  {
+    "questionNo": 7,
+    "question": ["<div style='display:flex'><div style='width:40%'><img width='35%' src='./assests/images/question/15.png'/></div><div style='width:60%'>The number of books borrowed from a library over 4 weeks was recorded. Who made the incorrect graph?</div></div>"],
+    "options": [
+      { "text": "Only A" },
+      { "text": "Only B" },
+      { "text": "Both" },
+      { "text": "None" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/16.png"
+  },
+  {
+    "questionNo": 8,
+    "question": ["<div style='display:flex'><div style='width:40%'><img width='35%' src='./assests/images/question/17.png'/></div><div style='width:60%'>The daily sales of bananas (in dozens) at a shop were recorded. Who made the correct graph?</div></div>"],
+    "options": [
+      { "text": "Student A" },
+      { "text": "Student B" },
+      { "text": "Both" },
+      { "text": "None" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/18.png"
+  },
+  {
+    "questionNo": 9,
+    "question": ["The attendance of boys and girls in a class over 5 days is recorded.<br>On which day did the girls have higher attendance than boys?"],
+    "options": [
+      { "text": "Monday" },
+      { "text": "Wednesday" },
+      { "text": "Thursday" },
+      { "text": "Friday" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/19.png"
+  },
+  {
+    "questionNo": 10,
+    "question": ["What was the total attendance of boys on Tuesday and Thursday?"],
+    "options": [
+      { "text": "50" },
+      { "text": "52" },
+      { "text": "53" },
+      { "text": "55" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/19.png"
+  },
+  {
+    "questionNo": 11,
+    "question": ["On which day was the combined attendance the highest?"],
+    "options": [
+      { "text": "Monday" },
+      { "text": "Tuesday" },
+      { "text": "Thursday" },
+      { "text": "Friday" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/19.png"
+  },
+  {
+    "questionNo": 12,
+    "question": ["What was the difference between boys’ and girls’ attendance on Monday?"],
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/19.png"
+  },
+  {
+    "questionNo": 13,
+    "question": ["On which day was the combined attendance the lowest?"],
+    "options": [
+      { "text": "Monday" },
+      { "text": "Tuesday" },
+      { "text": "Thursday" },
+      { "text": "Friday" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/19.png"
+  },
+  {
+    "questionNo": 14,
+    "question": ["What was the difference between boys’ and girls’ attendance on Friday?"],
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/19.png"
+  },
+  {
+    "questionNo": 15,
+    "question": ["<div style='display:flex'><div style='width:40%'><img width='35%' src='./assests/images/question/20.png'/></div><div style='width:60%'>The number of laptops and tablets sold in three shops was recorded. Who made the graph correctly?</div></div>"],
+    "options": [
+      { "text": "Student A" },
+      { "text": "Student B" },
+      { "text": "Both" },
+      { "text": "None" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/21.png"
+  }
+]
+
+
+
+
+    }
+  ]
+}
